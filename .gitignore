@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+backend/venv/
+frontend/node_modules/
+
+# Next.js build outputs
+frontend/.next/
+frontend/out/
+
+# IDE & OS files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+
+# Local Environment Variables
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+.env
+.env.local
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Railway local configs
+.railway/
